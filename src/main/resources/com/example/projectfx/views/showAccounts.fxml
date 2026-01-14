@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<SplitPane fx:id="splitPane" dividerPositions="0.1139705882352941" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="470.0" prefWidth="845.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectfx.controller.ShowAccountsController">
+  <items>
+    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+         <children>
+            <Button fx:id="backBtn" layoutX="26.0" layoutY="342.0" mnemonicParsing="false" onAction="#onBackBtn" prefHeight="36.0" prefWidth="36.0" style="-fx-background-color: #5B1DB8;" text="Back" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="10.0" />
+               </font>
+            </Button>
+         </children></AnchorPane>
+    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+         <children>
+            <TableView fx:id="tableView" editable="true" layoutX="98.0" layoutY="44.0" prefHeight="425.0" prefWidth="734.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="11.0" AnchorPane.topAnchor="44.0">
+               <columns>
+                  <TableColumn fx:id="lecturerName" prefWidth="99.20001220703125" text="Lecture Name" />
+                  <TableColumn fx:id="password" minWidth="0.0" prefWidth="98.4000244140625" text="Password" />
+                  <TableColumn fx:id="accountCourses" prefWidth="327.20000000000005" text="Courses" />
+               </columns>
+            </TableView>
+            <Label layoutX="26.0" layoutY="11.0" style="-fx-background-color: #5B1DB8;" text="Research" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="researchTextFeald" layoutX="127.0" layoutY="11.0" prefHeight="26.0" prefWidth="288.0" />
+         </children></AnchorPane>
+  </items>
+</SplitPane>

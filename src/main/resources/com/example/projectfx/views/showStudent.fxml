@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<SplitPane fx:id="splitPane" dividerPositions="0.142379679144385" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="470.0" prefWidth="845.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectfx.controller.ShowStudentController">
+  <items>
+    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+         <children>
+            <Button fx:id="backBtn" layoutX="30.0" layoutY="337.0" mnemonicParsing="false" onAction="#onBackBtn" prefHeight="36.0" prefWidth="36.0" style="-fx-background-color: #5B1DB8;" text="Back" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="10.0" />
+               </font>
+            </Button>
+         </children></AnchorPane>
+    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+         <children>
+            <TableView fx:id="tableView" editable="true" layoutX="12.0" layoutY="47.0" prefHeight="422.0" prefWidth="721.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="47.0">
+              <columns>
+                <TableColumn fx:id="gender" prefWidth="52.800010681152344" text="gender" />
+                <TableColumn fx:id="name" prefWidth="59.20001220703125" text="Name" />
+                  <TableColumn fx:id="univID" prefWidth="61.60003662109375" text="Univ ID" />
+                  <TableColumn fx:id="phoneNum" prefWidth="73.5999755859375" text="Phone Num" />
+                  <TableColumn fx:id="address" prefWidth="56.79998779296875" text="Address" />
+                  <TableColumn fx:id="studentCourses" prefWidth="425.6000671386719" text="student Courses" />
+              </columns>
+            </TableView>
+            <Label layoutX="33.0" layoutY="12.0" style="-fx-background-color: #5B1DB8;" text="Research" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="researchTextFeald" layoutX="137.0" layoutY="12.0" prefHeight="26.0" prefWidth="288.0" />
+         </children></AnchorPane>
+  </items>
+</SplitPane>

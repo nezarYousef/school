@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<SplitPane fx:id="splitPane" dividerPositions="0.057149632440123305" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="470.0" prefWidth="845.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectfx.controller.ShowAttendanceController">
+  <items>
+    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+         <children>
+            <Button fx:id="backBtn" layoutX="5.0" layoutY="348.0" mnemonicParsing="false" onAction="#onBackBtn" prefHeight="36.0" prefWidth="36.0" style="-fx-background-color: #5B1DB8;" text="Back" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="10.0" />
+               </font>
+            </Button>
+         </children></AnchorPane>
+    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+         <children>
+            <TableView fx:id="tableView" editable="true" layoutY="58.0" prefHeight="411.0" prefWidth="673.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="58.0">
+              <columns>
+                <TableColumn fx:id="studentName" prefWidth="220.79997408390045" text="Student Name" />
+                <TableColumn fx:id="univID" minWidth="0.0" prefWidth="352.00006103515625" text="Student ID" />
+                  <TableColumn fx:id="studentIsPresent" prefWidth="179.20001220703125" text="is Present" />
+              </columns>
+            </TableView>
+            <Label layoutX="1.0" layoutY="14.0" style="-fx-background-color: #5B1DB8;" text="Searcah" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="searchTextField" layoutX="75.0" layoutY="14.0" onAction="#onSearch" prefHeight="26.0" prefWidth="288.0" />
+            <TextField fx:id="courseName" layoutX="583.0" layoutY="2.0" prefHeight="26.0" prefWidth="126.0" />
+            <TextField fx:id="lectureName" layoutX="583.0" layoutY="30.0" prefHeight="26.0" prefWidth="126.0" />
+            <TextField fx:id="classRoom" layoutX="715.0" layoutY="14.0" prefHeight="26.0" prefWidth="76.0" />
+            <TextField fx:id="numberOfStudent" layoutX="502.0" layoutY="2.0" prefHeight="26.0" prefWidth="76.0" />
+            <TextField fx:id="percentage" layoutX="502.0" layoutY="30.0" prefHeight="26.0" prefWidth="76.0" />
+            <Label layoutX="369.0" layoutY="6.0" text="Number of students">
+               <font>
+                  <Font name="System Bold" size="13.0" />
+               </font>
+            </Label>
+            <Label layoutX="364.0" layoutY="35.0" text="Attendees  percentage">
+               <font>
+                  <Font name="System Bold" size="13.0" />
+               </font>
+            </Label>
+         </children></AnchorPane>
+  </items>
+</SplitPane>

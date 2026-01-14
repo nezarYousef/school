@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<SplitPane fx:id="splitPane" dividerPositions="0.48495989304812825" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectfx.controller.RemoveStudentController">
+    <items>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+            <children>
+                <Button fx:id="backBtn" layoutX="15.0" layoutY="336.0" mnemonicParsing="false" onAction="#onBack" prefHeight="36.0" prefWidth="36.0" style="-fx-background-color: #5B1DB8;" text="Back" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="10.0" />
+                    </font>
+                </Button>
+            <GridPane layoutX="15.0" layoutY="33.0" prefHeight="265.0" prefWidth="263.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+               </rowConstraints>
+               <children>
+                  <Label prefHeight="39.0" prefWidth="130.0" text="Student ID" textAlignment="CENTER">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="studentId1" prefHeight="36.0" prefWidth="107.0" promptText="Enter Student ID " GridPane.columnIndex="1" />
+                  <TextField fx:id="courseId1" prefHeight="36.0" prefWidth="107.0" promptText="Enter course Id " GridPane.columnIndex="1" GridPane.rowIndex="1">
+                     <font>
+                        <Font size="11.0" />
+                     </font>
+                  </TextField>
+                  <Label prefHeight="39.0" prefWidth="130.0" text="Course ID" textAlignment="CENTER" GridPane.rowIndex="1">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+               </children>
+            </GridPane>
+            <Button fx:id="removeStudent1" layoutX="84.0" layoutY="308.0" mnemonicParsing="false" onAction="#addCourseToStudent" prefHeight="40.0" prefWidth="167.0" style="-fx-background-color: #5B1DB8;" text="Add course to student" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            </children></AnchorPane>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="398.0" prefWidth="389.0">
+            <children>
+                <GridPane layoutX="36.0" layoutY="37.0" prefHeight="265.0" prefWidth="263.0">
+                    <columnConstraints>
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                    </columnConstraints>
+                    <rowConstraints>
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    </rowConstraints>
+                    <children>
+                        <Label prefHeight="39.0" prefWidth="130.0" text="Student ID" textAlignment="CENTER">
+                            <font>
+                                <Font size="18.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="studentId" prefHeight="36.0" prefWidth="107.0" promptText="Enter Student ID " GridPane.columnIndex="1" />
+                        <TextField fx:id="courseId" prefHeight="36.0" prefWidth="107.0" promptText="Enter course Id " GridPane.columnIndex="1" GridPane.rowIndex="1">
+                            <font>
+                                <Font size="11.0" />
+                            </font>
+                        </TextField>
+                        <Label prefHeight="39.0" prefWidth="130.0" text="From Course" textAlignment="CENTER" GridPane.rowIndex="1">
+                            <font>
+                                <Font size="18.0" />
+                            </font>
+                        </Label>
+                    </children>
+                </GridPane>
+                <Button fx:id="removeStudent" layoutX="123.0" layoutY="307.0" mnemonicParsing="false" onAction="#removeStudent" prefHeight="40.0" prefWidth="167.0" style="-fx-background-color: #5B1DB8;" text="Remove Student " textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="14.0" />
+                    </font>
+                </Button>
+                <ImageView fitHeight="116.0" fitWidth="102.0" layoutX="10.0" layoutY="269.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../images/remove-user.png" />
+                    </image>
+                </ImageView>
+            </children></AnchorPane>
+    </items>
+</SplitPane>
